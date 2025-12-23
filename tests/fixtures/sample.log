@@ -1,0 +1,23 @@
+2025-12-22T10:12:33Z INFO Service started
+2025-12-22T10:12:34Z DEBUG Initializing modules
+2025-12-22T10:12:35Z WARNING Low disk space
+2025-12-22T10:12:36Z ERROR Failed to connect to DB
+2025-12-22T10:12:37Z INFO Retrying connection
+2025-12-22T10:12:38Z ERROR Connection timeout
+2025-12-22T10:12:39Z INFO Connection established
+2025-12-22T10:12:40Z DEBUG Processing request
+2025-12-22T10:12:41Z INFO Request completed
+2025-12-22T10:12:42Z WARN Deprecated API usage
+2025-12-22T10:12:43Z INFO Shutting down
+2025-12-22T10:12:44Z ERROR Exception in shutdown
+2025-12-22T10:12:45Z INFO Shutdown complete
+[2025-12-22 10:12:46] INFO Post-shutdown cleanup
+2025-12-22 10:12:47 INFO Cleanup finished
+2025-12-22T10:12:48Z ERROR User login failed for email john.doe@example.com from 192.168.1.10
+2025-12-22T10:12:49Z ERROR TraceId=7f3a9c1d2e3f4a5b6c7d8e9f0a1b2c3d requestId=550e8400-e29b-41d4-a716-446655440000
+2025-12-22T10:12:50Z ERROR GET https://api.example.com/v1/users/12345 returned 503 in 1200ms
+2025-12-22T10:12:51Z ERROR Config loaded from /etc/myapp/config.yaml and C:\ProgramData\MyApp\config.json
+2025-12-22T10:12:52Z ERROR Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEyMzQ1fQ.signature
+2025-12-22T10:12:53Z ERROR Redis connection failed at 0xDEADBEEF after 3 retries (userId=987654)
+No timestamp here but ERROR occurred
+Another line without timestamp
